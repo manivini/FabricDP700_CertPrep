@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Transcripts (large files, copyrighted content)
+transcripts/
+
+# OneNote export (personal notes)
+study_materials/Fabric Certification.onex
+study_materials/Fabric Certification.docx
+study_materials/onenote_notes.txt
